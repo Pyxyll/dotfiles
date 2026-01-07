@@ -1,0 +1,180 @@
+/* System24 Pink Theme for SwayNC */
+
+* {
+    all: unset;
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 13px;
+}
+
+/* Main panel */
+.control-center {
+    background: #141414;
+    border: 2px solid #2a2a2a;
+    padding: 10px;
+}
+
+/* Title */
+.widget-title {
+    padding: 8px 10px;
+    margin-bottom: 5px;
+}
+
+.widget-title > label {
+    color: #da2862;
+    font-size: 14px;
+}
+
+.widget-title > button {
+    background: #191919;
+    color: #888888;
+    border: 1px solid #2a2a2a;
+    padding: 4px 10px;
+}
+
+.widget-title > button:hover {
+    background: #252525;
+    border-color: #da2862;
+    color: #da2862;
+}
+
+/* DND */
+.widget-dnd {
+    background: #191919;
+    border: 1px solid #2a2a2a;
+    padding: 10px 12px;
+    margin: 5px 0;
+}
+
+.widget-dnd > label {
+    color: #888888;
+}
+
+.widget-dnd > switch {
+    background: #2a2a2a;
+}
+
+.widget-dnd > switch:checked {
+    background: #da2862;
+}
+
+.widget-dnd > switch slider {
+    background: #888888;
+}
+
+.widget-dnd > switch:checked slider {
+    background: #ffffff;
+}
+
+/* Notifications area */
+.widget-notifications {
+    background: #141414;
+}
+
+.notification-row {
+    background: #141414;
+}
+
+.notification {
+    background: #191919;
+    border: 1px solid #2a2a2a;
+    padding: 10px;
+    margin: 5px 0;
+}
+
+.notification:hover {
+    border-color: #3a3a3a;
+}
+
+.summary {
+    color: #c0caf5;
+    font-weight: bold;
+}
+
+.time {
+    color: #565f89;
+}
+
+.body {
+    color: #888888;
+}
+
+.close-button {
+    background: #252525;
+    color: #565f89;
+}
+
+.close-button:hover {
+    background: #da2862;
+    color: #ffffff;
+}
+
+/* Empty state */
+.widget-label {
+    background: #141414;
+}
+
+.widget-label > label {
+    color: #565f89;
+}
+
+/* Floating notifications */
+.floating-notifications .notification {
+    background: #141414;
+    border: 2px solid #2a2a2a;
+    margin: 10px;
+}
+
+/* Critical */
+.critical {
+    border-color: #f7768e;
+}
+
+/* MPRIS Widget */
+.widget-mpris {
+    background: #191919;
+    border: 1px solid #2a2a2a;
+    padding: 10px;
+    margin: 5px 0;
+}
+
+.widget-mpris-player {
+    background: transparent;
+    padding: 8px;
+}
+
+.widget-mpris-album-art {
+    border: 1px solid #2a2a2a;
+    border-radius: 0;
+}
+
+.widget-mpris-title {
+    color: #c0caf5;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.widget-mpris-subtitle {
+    color: #888888;
+    font-size: 12px;
+}
+
+.widget-mpris > box > button {
+    background: #252525;
+    color: #888888;
+    border: 1px solid #2a2a2a;
+    border-radius: 0;
+    min-width: 28px;
+    min-height: 28px;
+    margin: 2px;
+}
+
+.widget-mpris > box > button:hover {
+    background: #2a2a2a;
+    color: #da2862;
+    border-color: #da2862;
+}
+
+.widget-mpris > box > button:active {
+    background: #da2862;
+    color: #ffffff;
+}

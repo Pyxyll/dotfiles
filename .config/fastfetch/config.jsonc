@@ -1,0 +1,109 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "type": "small",
+        "source": "arch_small",
+        "color": {
+            "1": "#da2862",
+            "2": "#da2862"
+        },
+        "padding": {
+            "top": 1,
+            "left": 2,
+            "right": 2
+        }
+    },
+    "display": {
+        "separator": " → ",
+        "color": {
+            "keys": "#da2862",
+            "title": "white"
+        }
+    },
+    "modules": [
+        {
+            "type": "custom",
+            "format": "┌─ \u001b[38;2;218;40;98mpyxyll@ramless\u001b[0m ─────────────────────┐"
+        },
+        {
+            "type": "os",
+            "key": "  os",
+            "keyColor": "#da2862"
+        },
+        {
+            "type": "kernel",
+            "key": "  kernel",
+            "keyColor": "#da2862"
+        },
+        {
+            "type": "packages",
+            "key": "  pkgs",
+            "keyColor": "#da2862"
+        },
+        {
+            "type": "shell",
+            "key": "  shell",
+            "keyColor": "#da2862"
+        },
+        {
+            "type": "wm",
+            "key": "  wm",
+            "keyColor": "#da2862"
+        },
+        {
+            "type": "terminal",
+            "key": "  term",
+            "keyColor": "#da2862"
+        },
+        "break",
+        {
+            "type": "cpu",
+            "key": "  cpu",
+            "keyColor": "#da2862"
+        },
+        {
+            "type": "gpu",
+            "key": "  gpu",
+            "keyColor": "#da2862",
+            "format": "{name}"
+        },
+        {
+            "type": "memory",
+            "key": "  mem",
+            "keyColor": "#da2862"
+        },
+        {
+            "type": "disk",
+            "key": "  root",
+            "keyColor": "#da2862",
+            "folders": "/"
+        },
+        {
+            "type": "disk",
+            "key": "  storage",
+            "keyColor": "#da2862",
+            "folders": "/mnt/storage"
+        },
+        {
+            "type": "disk",
+            "key": "  gdrive",
+            "keyColor": "#da2862",
+            "folders": "/home/pyxyll/GoogleDrive"
+        },
+        {
+            "type": "uptime",
+            "key": "  up",
+            "keyColor": "#da2862"
+        },
+        {
+            "type": "custom",
+            "format": "└──────────────────────────────────────┘"
+        },
+        "break",
+        {
+            "type": "colors",
+            "paddingLeft": 2,
+            "symbol": "circle"
+        }
+    ]
+}

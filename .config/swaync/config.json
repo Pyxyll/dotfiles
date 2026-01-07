@@ -1,0 +1,65 @@
+{
+  "$schema": "/etc/xdg/swaync/configSchema.json",
+  "positionX": "right",
+  "positionY": "top",
+  "layer": "overlay",
+  "control-center-layer": "overlay",
+  "layer-shell": true,
+  "cssPriority": "user",
+  "control-center-margin-top": 10,
+  "control-center-margin-bottom": 10,
+  "control-center-margin-right": 10,
+  "control-center-margin-left": 0,
+  "control-center-exclusive-zone": false,
+  "notification-2fa-action": true,
+  "notification-inline-replies": false,
+  "notification-icon-size": 48,
+  "notification-body-image-height": 100,
+  "notification-body-image-width": 200,
+  "timeout": 10,
+  "timeout-low": 5,
+  "timeout-critical": 0,
+  "fit-to-screen": false,
+  "control-center-width": 380,
+  "control-center-height": 500,
+  "notification-window-width": 380,
+  "keyboard-shortcuts": true,
+  "image-visibility": "when-available",
+  "transition-time": 200,
+  "hide-on-clear": false,
+  "hide-on-action": true,
+  "script-fail-notify": true,
+  "scripts": {
+    "notify-sound": {
+      "exec": "pw-play /usr/share/sounds/freedesktop/stereo/message.oga",
+      "app-name": ".*",
+      "run-on": "receive"
+    }
+  },
+  "notification-visibility": {},
+  "widgets": [
+    "title",
+    "mpris",
+    "dnd",
+    "notifications"
+  ],
+  "widget-config": {
+    "title": {
+      "text": "[ notifications ]",
+      "clear-all-button": true,
+      "button-text": "[ clear ]"
+    },
+    "mpris": {
+      "image-size": 64,
+      "image-radius": 0,
+      "blur": false,
+      "blacklist": ["firefox", "zen", "Mozilla"]
+    },
+    "dnd": {
+      "text": "[ do not disturb ]"
+    },
+    "notifications": {
+      "empty-message": "[ no notifications ]"
+    }
+  }
+}

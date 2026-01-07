@@ -1,0 +1,478 @@
+/* System24 Theme - TUI Style */
+/* Accent: #da2862 */
+
+/* Remove all rounded corners for TUI feel */
+* {
+    border-radius: 0;
+}
+
+/* Base colors */
+@define-color theme_bg_color #0c0e14;
+@define-color theme_fg_color #a0a8cd;
+@define-color theme_base_color #12141a;
+@define-color theme_selected_bg_color #da2862;
+@define-color theme_selected_fg_color #ffffff;
+@define-color borders #414868;
+@define-color accent_bg_color #da2862;
+@define-color accent_color #da2862;
+@define-color accent_fg_color #ffffff;
+
+/* Main window background */
+window, .background {
+    background-color: #0c0e14;
+    color: #a0a8cd;
+}
+
+/* All views/lists */
+.view, textview, treeview, list, row {
+    background-color: #12141a;
+    color: #a0a8cd;
+}
+
+treeview:selected, .view:selected, list row:selected, row:selected {
+    background-color: #da2862;
+    color: #ffffff;
+}
+
+/* Headerbar - flat TUI style */
+headerbar, .titlebar {
+    background: #0c0e14;
+    border-bottom: 1px solid #da2862;
+    box-shadow: none;
+    padding: 4px 8px;
+    min-height: 32px;
+}
+
+headerbar:backdrop {
+    background: #0c0e14;
+    border-bottom: 1px solid #414868;
+}
+
+headerbar .title, headerbar .subtitle {
+    color: #a0a8cd;
+}
+
+/* Buttons - flat style */
+button {
+    background: #12141a;
+    border: 1px solid #414868;
+    color: #a0a8cd;
+    padding: 4px 8px;
+    box-shadow: none;
+}
+
+button:hover {
+    background: #1a1b26;
+    border-color: #da2862;
+    color: #da2862;
+}
+
+button:active, button:checked {
+    background: #da2862;
+    color: #ffffff;
+    border-color: #da2862;
+}
+
+button.suggested-action {
+    background: #da2862;
+    color: #ffffff;
+    border-color: #da2862;
+}
+
+/* Sidebar */
+.sidebar, placessidebar, .navigation-sidebar {
+    background-color: #0c0e14;
+    border-right: 1px solid #414868;
+}
+
+.sidebar row, placessidebar row, .navigation-sidebar row {
+    color: #a0a8cd;
+    padding: 4px 8px;
+}
+
+.sidebar row:selected, placessidebar row:selected, .navigation-sidebar row:selected {
+    background-color: #da2862;
+    color: #ffffff;
+}
+
+.sidebar row:hover, placessidebar row:hover {
+    background-color: #1a1b26;
+}
+
+/* Toolbar */
+toolbar, .toolbar {
+    background: #0c0e14;
+    border-bottom: 1px solid #414868;
+    padding: 2px;
+}
+
+/* Path bar / breadcrumbs */
+.path-bar button, .linked button {
+    background: #12141a;
+    border: 1px solid #414868;
+    color: #a0a8cd;
+}
+
+.path-bar button:hover, .linked button:hover {
+    border-color: #da2862;
+    color: #da2862;
+}
+
+.path-bar button:checked, .path-bar button:active {
+    background: #da2862;
+    color: #ffffff;
+}
+
+/* Entry/input fields */
+entry {
+    background: #12141a;
+    border: 1px solid #414868;
+    color: #a0a8cd;
+    padding: 4px 8px;
+}
+
+entry:focus {
+    border-color: #da2862;
+    box-shadow: none;
+}
+
+/* Scrollbars - minimal */
+scrollbar {
+    background: #0c0e14;
+}
+
+scrollbar slider {
+    background: #414868;
+    min-width: 8px;
+    min-height: 8px;
+}
+
+scrollbar slider:hover {
+    background: #da2862;
+}
+
+/* Selection */
+*:selected, *:selected:focus, selection {
+    background-color: #da2862;
+    color: #ffffff;
+}
+
+/* Links */
+*:link, button:link, label:link {
+    color: #da2862;
+}
+
+/* Checkboxes and radio buttons */
+check, radio {
+    background: #12141a;
+    border: 1px solid #414868;
+    color: #a0a8cd;
+}
+
+check:checked, radio:checked {
+    background: #da2862;
+    border-color: #da2862;
+    color: #ffffff;
+}
+
+/* Switches */
+switch {
+    background: #12141a;
+    border: 1px solid #414868;
+}
+
+switch:checked {
+    background: #da2862;
+}
+
+switch slider {
+    background: #a0a8cd;
+}
+
+/* Progress bars */
+progressbar trough {
+    background: #12141a;
+    border: 1px solid #414868;
+}
+
+progressbar progress {
+    background: #da2862;
+}
+
+/* Menubar (File, Edit, View, etc.) */
+menubar, .menubar {
+    background: #0c0e14;
+    color: #a0a8cd;
+    border-bottom: 1px solid #414868;
+}
+
+menubar > menuitem, .menubar > menuitem {
+    background: #0c0e14;
+    color: #a0a8cd;
+    padding: 4px 8px;
+}
+
+menubar > menuitem:hover, .menubar > menuitem:hover {
+    background: #da2862;
+    color: #ffffff;
+}
+
+menubar > menuitem:selected, .menubar > menuitem:selected {
+    background: #da2862;
+    color: #ffffff;
+}
+
+/* Menus (dropdowns) */
+menu, .menu, .context-menu, popover {
+    background: #0c0e14;
+    border: 1px solid #da2862;
+    color: #a0a8cd;
+}
+
+menu menuitem, .menu menuitem {
+    background: #0c0e14;
+    color: #a0a8cd;
+    padding: 4px 8px;
+}
+
+menu menuitem:hover, .menu menuitem:hover {
+    background: #da2862;
+    color: #ffffff;
+}
+
+/* Tooltips */
+tooltip, .tooltip {
+    background: #0c0e14;
+    border: 1px solid #da2862;
+    color: #a0a8cd;
+}
+
+/* Notebook/tabs */
+notebook, .notebook {
+    background: #0c0e14;
+}
+
+notebook header {
+    background: #0c0e14;
+    border-bottom: 1px solid #414868;
+}
+
+notebook tab {
+    background: #12141a;
+    border: 1px solid #414868;
+    padding: 4px 12px;
+    color: #565f89;
+}
+
+notebook tab:checked {
+    background: #0c0e14;
+    border-bottom-color: #0c0e14;
+    color: #da2862;
+}
+
+/* Separators */
+separator {
+    background: #414868;
+}
+
+/* Status bar */
+statusbar {
+    background: #0c0e14;
+    border-top: 1px solid #414868;
+    color: #565f89;
+}
+
+/* Icon view (Thunar grid view) */
+.view.cell:selected {
+    background-color: #da2862;
+}
+
+iconview {
+    background: #12141a;
+}
+
+iconview:selected {
+    background: #da2862;
+}
+
+/* Dialogs and preference windows */
+dialog, messagedialog, .dialog-vbox, .dialog-action-box {
+    background: #0c0e14;
+    color: #a0a8cd;
+}
+
+/* Frames and boxes */
+frame, .frame, box, .vertical, .horizontal {
+    background-color: transparent;
+}
+
+frame > border, .frame > border {
+    border-color: #414868;
+    background: #0c0e14;
+}
+
+frame > label, .frame > label {
+    color: #da2862;
+}
+
+/* Stack and stack switcher (preferences sidebar) */
+stack, stackswitcher {
+    background: #0c0e14;
+}
+
+stackswitcher button {
+    background: #0c0e14;
+    color: #a0a8cd;
+    border: none;
+    border-bottom: 2px solid transparent;
+}
+
+stackswitcher button:checked {
+    background: #0c0e14;
+    color: #da2862;
+    border-bottom: 2px solid #da2862;
+}
+
+stackswitcher button:hover {
+    background: #1a1b26;
+}
+
+/* Combo boxes */
+combobox, combobox button {
+    background: #12141a;
+    color: #a0a8cd;
+    border: 1px solid #414868;
+}
+
+combobox button:hover {
+    border-color: #da2862;
+}
+
+combobox window, combobox menu {
+    background: #0c0e14;
+}
+
+/* Spinbutton */
+spinbutton {
+    background: #12141a;
+    border: 1px solid #414868;
+    color: #a0a8cd;
+}
+
+spinbutton button {
+    background: #12141a;
+    border: none;
+}
+
+spinbutton button:hover {
+    background: #da2862;
+    color: #ffffff;
+}
+
+/* Labels */
+label {
+    color: #a0a8cd;
+}
+
+label.dim-label {
+    color: #565f89;
+}
+
+/* Infobar */
+infobar {
+    background: #12141a;
+    border: 1px solid #414868;
+}
+
+/* Expander */
+expander title {
+    color: #a0a8cd;
+}
+
+expander arrow {
+    color: #da2862;
+}
+
+/* Grid and list boxes */
+grid, listbox {
+    background: #0c0e14;
+}
+
+listbox row {
+    background: #0c0e14;
+    color: #a0a8cd;
+    padding: 4px 8px;
+}
+
+listbox row:hover {
+    background: #1a1b26;
+}
+
+listbox row:selected {
+    background: #da2862;
+    color: #ffffff;
+}
+
+/* Paned separator */
+paned > separator {
+    background: #414868;
+}
+
+/* Scale/slider */
+scale {
+    background: transparent;
+}
+
+scale trough {
+    background: #12141a;
+    border: 1px solid #414868;
+}
+
+scale highlight {
+    background: #da2862;
+}
+
+scale slider {
+    background: #a0a8cd;
+    border: none;
+}
+
+scale slider:hover {
+    background: #da2862;
+}
+
+/* Levelbar */
+levelbar trough {
+    background: #12141a;
+}
+
+levelbar block.filled {
+    background: #da2862;
+}
+
+/* Calendar */
+calendar {
+    background: #0c0e14;
+    color: #a0a8cd;
+}
+
+calendar:selected {
+    background: #da2862;
+    color: #ffffff;
+}
+
+/* Catch-all for any remaining grey backgrounds */
+.content, .action-area, .dialog-action-area {
+    background: #0c0e14;
+}
+
+GtkBox, GtkGrid, GtkFrame, GtkNotebook {
+    background-color: #0c0e14;
+}
+
+/* Remove shadows everywhere */
+* {
+    box-shadow: none;
+    -gtk-icon-shadow: none;
+    text-shadow: none;
+}

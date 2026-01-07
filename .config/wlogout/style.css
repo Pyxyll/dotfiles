@@ -1,0 +1,60 @@
+/* System24 Pink Theme for wlogout */
+
+* {
+    all: unset;
+    background-image: none;
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 12px;
+}
+
+window {
+    background-color: rgba(20, 20, 20, 0.9);
+}
+
+button {
+    color: #888888;
+    background-color: #191919;
+    border: 2px solid #2a2a2a;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 48px;
+    border-radius: 0;
+    margin: 5px;
+    min-width: 80px;
+    min-height: 80px;
+    outline-style: none;
+    outline-color: transparent;
+}
+
+button:hover,
+button:focus,
+button:checked {
+    background-color: #252525;
+    border-color: #da2862;
+    color: #da2862;
+    outline-style: none;
+    outline-color: transparent;
+    box-shadow: none;
+}
+
+button:active {
+    background-color: #da2862;
+    border-color: #da2862;
+    color: #ffffff;
+}
+
+#lock {
+    background-image: url("/home/pyxyll/.config/wlogout/icons/lock.svg");
+}
+
+#logout {
+    background-image: url("/home/pyxyll/.config/wlogout/icons/logout.svg");
+}
+
+#shutdown {
+    background-image: url("/home/pyxyll/.config/wlogout/icons/shutdown.svg");
+}
+
+#reboot {
+    background-image: url("/home/pyxyll/.config/wlogout/icons/reboot.svg");
+}

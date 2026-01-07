@@ -1,0 +1,27 @@
+# System24 cava config
+
+[general]
+framerate = 60
+autosens = 1
+bars = 0
+bar_width = 2
+bar_spacing = 1
+
+[input]
+method = pipewire
+source = auto
+
+[output]
+method = ncurses
+channels = stereo
+
+[color]
+gradient = 1
+gradient_count = 4
+gradient_color_1 = '#6b1431'
+gradient_color_2 = '#da2862'
+gradient_color_3 = '#ff6b9d'
+gradient_color_4 = '#ff9ebb'
+
+[smoothing]
+noise_reduction = 77

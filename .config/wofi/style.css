@@ -1,0 +1,74 @@
+/* System24 Theme - TUI Style */
+/* Accent: #da2862 */
+
+* {
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 13px;
+}
+
+window {
+    background-color: rgba(10, 10, 10, 0.95);
+    border: none;
+    border-radius: 0;
+    padding: 12px;
+}
+
+#outer-box {
+    background-color: rgba(12, 14, 20, 1);
+    border: 1px solid #414868;
+    border-radius: 0;
+    padding: 8px;
+}
+
+#input {
+    background-color: #0a0a0a;
+    color: #a0a8cd;
+    border: 1px solid #414868;
+    border-radius: 0;
+    padding: 10px 14px;
+    margin: 4px;
+    margin-bottom: 8px;
+}
+
+#input:focus {
+    border: 1px solid #da2862;
+    box-shadow: none;
+}
+
+#inner-box {
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 4px;
+}
+
+#scroll {
+    background-color: transparent;
+    border: none;
+    margin: 4px;
+}
+
+#text {
+    color: #a0a8cd;
+    padding: 4px 8px;
+}
+
+#text:selected {
+    color: #da2862;
+}
+
+#entry {
+    background-color: transparent;
+    border-radius: 0;
+    padding: 6px 10px;
+    margin: 2px 4px;
+}
+
+#entry:selected {
+    background-color: #1a1b26;
+    border: 1px solid #da2862;
+}
+
+#img {
+    margin-right: 10px;
+}

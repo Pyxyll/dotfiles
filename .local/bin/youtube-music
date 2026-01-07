@@ -1,0 +1,6 @@
+#!/bin/bash
+# Launch YouTube Music and send to special workspace
+
+chromium --app=https://music.youtube.com &
+sleep 2
+hyprctl dispatch movetoworkspace "special:music,class:chrome-music.youtube.com__-Default"

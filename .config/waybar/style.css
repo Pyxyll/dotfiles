@@ -1,0 +1,75 @@
+/* System24 Theme - TUI Style */
+/* Accent: #da2862 */
+
+* {
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 13px;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: rgba(12, 14, 20, 0.9);
+    color: #a0a8cd;
+}
+
+#workspaces button {
+    padding: 0 4px;
+    color: #565f89;
+    background: transparent;
+}
+
+#workspaces button:hover {
+    background: transparent;
+    color: #a0a8cd;
+}
+
+#workspaces button.active {
+    color: #da2862;
+}
+
+#workspaces button.urgent {
+    color: #f7768e;
+}
+
+#window {
+    padding: 0 8px;
+    color: #565f89;
+}
+
+#clock,
+#cpu,
+#memory,
+#network,
+#pulseaudio {
+    padding: 0 8px;
+    color: #da2862;
+}
+
+#pulseaudio.muted {
+    color: #565f89;
+}
+
+#tray {
+    padding: 0 8px;
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+    background-color: #da2862;
+}
+
+#custom-notification {
+    padding: 0 8px;
+    color: #da2862;
+}
+
+#custom-notification.dnd-notification,
+#custom-notification.dnd-none {
+    color: #565f89;
+}

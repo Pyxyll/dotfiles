@@ -1,0 +1,6 @@
+#!/bin/bash
+# Force discrete GPU for ATLauncher/Minecraft
+export DRI_PRIME=1
+export MESA_VK_DEVICE_SELECT=1002:7550
+export AMD_VULKAN_ICD=RADV
+exec atlauncher "$@"
